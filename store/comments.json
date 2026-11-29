@@ -20870,6 +20870,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-11-27T12:51:03Z"
+    },
+    {
+      "external_id": "Ugx15H0dhTJKcjdame54AaABAg",
+      "text": "Please launch winter meal with new collectables and gifts as soon as possible",
+      "posted_at": "2026-11-29T09:50:56Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-11-29T12:16:10Z"
     }
   ],
   "burgerking": [
