@@ -3085,5 +3085,14 @@
     "rows_upserted": 2,
     "status": "warn",
     "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#videoId\\\"\\u003evideoId\\u003c/a\\u003e\\u003; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#videoId\\\"\\u003evideoId\\u003c/a\\u003e\\u003; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#videoId\\\"\\u003evideoId\\u003c/a\\u003e\\u003; Instagram comment fetching skipped — over $4.00/mo ceiling"
+  },
+  {
+    "fn": "pull_trends",
+    "started_at": "2026-11-30T14:44:44Z",
+    "finished_at": "2026-11-30T14:44:49Z",
+    "rows_in": 7,
+    "rows_upserted": 0,
+    "status": "error",
+    "error": "batch ['kfc', 'pizzahut', 'tacobell', 'mcdonalds_in', 'burgerking']: The request failed: Google returned a response with code 429; batch ['kfc', 'dominos', 'subway']: The request failed: Google returned a response with code 429"
   }
 ]

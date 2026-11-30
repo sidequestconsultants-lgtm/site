@@ -1,86 +1,86 @@
 {
   "kfc": {
     "series": [
-      21.6,
-      24.2,
-      23.8,
-      23.3,
-      30.5,
-      22.6
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "KFC India + KFC near me + KFC menu + KFC offer + KFC coupon",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "pizzahut": {
     "series": [
-      11.8,
-      3.9,
-      7.1,
-      5.3,
-      6.5,
-      5.6
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "Pizza Hut India + Pizza Hut near me + Pizza Hut menu + Pizza Hut offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "tacobell": {
     "series": [
-      1.9,
-      1.4,
-      0.1,
-      0.6,
-      0.4,
-      1.6
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "Taco Bell India + Taco Bell near me + Taco Bell menu + Taco Bell offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "mcdonalds_in": {
     "series": [
-      3.2,
-      2.0,
-      2.3,
-      1.9,
-      2.3,
-      2.2
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "McDonalds India + McDonalds near me + McDonalds menu + McDonalds offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "burgerking": {
     "series": [
-      8.7,
-      6.6,
-      7.1,
-      7.4,
-      9.7,
-      9.8
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "Burger King India + Burger King near me + Burger King menu + BK offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "dominos": {
     "series": [
-      19.7,
-      14.6,
-      19.6,
-      19.1,
-      19.3,
-      22.8
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "Dominos India + Dominos near me + Dominos menu + Dominos offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   },
   "subway": {
     "series": [
-      8.0,
-      6.8,
-      5.9,
-      5.9,
-      6.9,
-      6.5
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
     ],
     "query": "Subway India + Subway near me + Subway menu + Subway offer",
-    "fetched_at": "2026-11-23T13:54:02Z"
+    "fetched_at": "2026-11-30T14:44:49Z"
   }
 }
