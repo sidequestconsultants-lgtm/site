@@ -13064,6 +13064,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-11-28T12:02:08Z"
+    },
+    {
+      "external_id": "UgzU08BfY4btVmVqOwp4AaABAg",
+      "text": "Why KFC in kerala, India is sooo bad,",
+      "posted_at": "2026-11-29T15:23:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-11-30T14:04:22Z"
     }
   ],
   "pizzahut": [
@@ -15224,6 +15237,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-11-28T12:02:10Z"
+    },
+    {
+      "external_id": "UgzlPdhM8sJsrVmppOh4AaABAg",
+      "text": "❤❤❤❤",
+      "posted_at": "2026-11-30T07:50:02Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-11-30T14:04:25Z"
     }
   ],
   "tacobell": [

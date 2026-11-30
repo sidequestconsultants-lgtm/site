@@ -1,0 +1,1257 @@
+{
+  "meta": {
+    "updated": "30 NOV 19:34 IST",
+    "updatedISO": "2026-11-30T14:04:29Z",
+    "spamRateBase": 0.61,
+    "handles": {
+      "kfc": {
+        "ig": [
+          "@kfcindia_official"
+        ],
+        "yt": "UCg5ukNutGtg1KqvWwuc56xw",
+        "fb": [
+          "KFC-India-61563476804822"
+        ]
+      },
+      "pizzahut": {
+        "ig": [
+          "@pizzahut_india"
+        ],
+        "yt": "UCOBjFMnb_0rfwV0plAYXsfQ",
+        "fb": [
+          "pizzahutindia"
+        ]
+      },
+      "tacobell": {
+        "ig": [
+          "@tacobellindia"
+        ],
+        "yt": "UCOjKPr9SdoKhZHZ7CDdg_jg",
+        "fb": [
+          "tacobellindia"
+        ]
+      },
+      "mcdonalds_in": {
+        "ig": [
+          "@mcdonalds_india",
+          "@mcdonaldsinindia"
+        ],
+        "yt": "UCaj66rhgdjzNmIQ6rtcFxzw",
+        "fb": [
+          "McDonaldsIndia",
+          "McDonaldsinIndia"
+        ]
+      },
+      "burgerking": {
+        "ig": [
+          "@burgerkingindia"
+        ],
+        "yt": null,
+        "fb": [
+          "burgerkingindia"
+        ]
+      },
+      "dominos": {
+        "ig": [
+          "@dominos_india"
+        ],
+        "yt": "@DominosPizzaIndia",
+        "fb": [
+          "dominospizzaindia"
+        ]
+      },
+      "subway": {
+        "ig": [
+          "@subway_india"
+        ],
+        "yt": "@SubwayIndiaSocial",
+        "fb": [
+          "SubwayIndia"
+        ]
+      }
+    },
+    "trendsQueries": {
+      "kfc": "KFC India + KFC near me + KFC menu + KFC offer + KFC coupon",
+      "pizzahut": "Pizza Hut India + Pizza Hut near me + Pizza Hut menu + Pizza Hut offer",
+      "tacobell": "Taco Bell India + Taco Bell near me + Taco Bell menu + Taco Bell offer",
+      "mcdonalds_in": "McDonalds India + McDonalds near me + McDonalds menu + McDonalds offer",
+      "burgerking": "Burger King India + Burger King near me + Burger King menu + BK offer",
+      "dominos": "Dominos India + Dominos near me + Dominos menu + Dominos offer",
+      "subway": "Subway India + Subway near me + Subway menu + Subway offer"
+    },
+    "anomalyThreshold": 1.8,
+    "coverageDays": 90,
+    "trackingSince": "2026-05-25",
+    "sources": {
+      "youtube": {
+        "status": "ok",
+        "detail": null,
+        "lastRun": "2026-11-30T14:04:19Z",
+        "rowsUpserted": 119
+      },
+      "instagram": {
+        "status": "quota_exhausted",
+        "detail": "kfc: Apify quota exhausted (403) for handle=kfcindia_official: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"You've used the $5.00 of monthly usage included in the Free plan, so Actor runs and other Apify services are blocked until your monthly usage cycle resets. GET https://api.apify.com/v2/users/me/limits shows when (monthlyUsageCyc. Skipping remaining brands for this run — credit won't recover mid-run.",
+        "lastRun": "2026-11-30T14:04:19Z",
+        "rowsUpserted": 0
+      },
+      "classification": {
+        "status": "ok",
+        "detail": null,
+        "lastRun": "2026-11-30T14:04:29Z",
+        "pendingPosts": 0,
+        "pendingComments": 0
+      }
+    },
+    "untrackedShareAssumption": 0.112,
+    "commentSample": {
+      "n": 283,
+      "spamRate": 0.322,
+      "ytShare": 0.261,
+      "igShare": 0.739
+    },
+    "excluded": {},
+    "logoSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 1.5 22 7v10l-10 5.5L2 17V7L12 1.5Z\" stroke=\"url(#lg)\" stroke-width=\"1.3\"/><circle cx=\"12\" cy=\"12\" r=\"3.1\" fill=\"var(--cyan)\"/><defs><linearGradient id=\"lg\" x1=\"2\" y1=\"1.5\" x2=\"22\" y2=\"22.5\"><stop stop-color=\"var(--violet)\"/><stop offset=\"1\" stop-color=\"var(--cyan)\"/></linearGradient></defs></svg>",
+    "labels": {
+      "vehicleAxis": "OFFER TYPE",
+      "vehicleSplitLabel": "OFFER MIX",
+      "vehicleShiftLabel": "OFFER MIX — SHIFT ACROSS WINDOW",
+      "vehicleMethodology": "OFFER TYPES",
+      "vehicleCaveat": "CONTENT CLASSIFIED BY OFFER TYPE — LAUNCH, VALUE, LTO, BRAND, DELIVERY, CSR.",
+      "printTag": "OFFER-CLASSIFIED",
+      "untrackedNote": "UNTRACKED HAS NO OFFER CLASSIFICATION"
+    },
+    "vehicles": [
+      {
+        "id": "new_launch",
+        "label": "NEW LAUNCH",
+        "color": "var(--v-new_launch)"
+      },
+      {
+        "id": "value_offer",
+        "label": "VALUE OFFER",
+        "color": "var(--v-value_offer)"
+      },
+      {
+        "id": "lto",
+        "label": "LIMITED TIME",
+        "color": "var(--v-lto)"
+      },
+      {
+        "id": "brand",
+        "label": "BRAND",
+        "color": "var(--v-brand)"
+      },
+      {
+        "id": "delivery",
+        "label": "DELIVERY",
+        "color": "var(--v-delivery)"
+      },
+      {
+        "id": "csr",
+        "label": "CSR",
+        "color": "var(--v-csr)"
+      },
+      {
+        "id": "unclassified",
+        "label": "UNCLASSIFIED",
+        "color": "var(--v-unclassified)"
+      }
+    ],
+    "themes": [
+      {
+        "id": "taste",
+        "label": "TASTE",
+        "lift": 0.7,
+        "outlierCaption": "complaints about a recipe or formulation change drew an unusual negative wave"
+      },
+      {
+        "id": "price",
+        "label": "PRICE",
+        "lift": 1.1,
+        "outlierCaption": "pricing backlash after a menu price revision reported out of {region}"
+      },
+      {
+        "id": "service",
+        "label": "SERVICE",
+        "lift": 1.6,
+        "outlierCaption": "service-speed and order-accuracy complaints spiked out of {region}"
+      },
+      {
+        "id": "delivery",
+        "label": "DELIVERY",
+        "lift": 1.4,
+        "outlierCaption": "delivery-partner complaints (late, cold, wrong order) spiked out of {region}"
+      },
+      {
+        "id": "hygiene",
+        "label": "HYGIENE",
+        "lift": 2.0,
+        "outlierCaption": "a hygiene or cleanliness complaint went semi-viral out of {region}"
+      },
+      {
+        "id": "other",
+        "label": "OTHER",
+        "lift": 1.0,
+        "outlierCaption": "a repost/meme thread drew an unusual negative comment wave"
+      }
+    ],
+    "metaAdNote": "Meta's Ad Library API returns only political and social-issue ads outside the EU and UK, and does not expose spend for commercial advertisers anywhere. No measured spend figure is obtainable for this category. All expense values are modelled from public impression proxies and published CPM benchmarks.",
+    "viewProxyCaveat": "VIEW-BASED PROXY · SHORT-FORM LOOPING CONTENT INFLATES COUNTS · NOT REACH",
+    "searchCaveat": "SEARCH INTEREST · RELATIVE INDEX 0–100 · NOT COMPARABLE TO SOV SCALE",
+    "soeTwoLayerNote": "SOE is modelled from a modelled input: paid/organic split is itself an estimate (views vs. a trailing-90-day median baseline), then converted to spend via CPM and format-mix assumptions. Two layers of estimation stack here — flagged, not hidden.",
+    "demandBlindSpotNote": "Swiggy and Zomato in-app search never touches Google, and for QSR that is plausibly the majority of purchase intent. This pipeline has no visibility into it at all — a larger gap here than it was for alcobev, where on-premise and retail discovery weren't dominated by a couple of apps this way.",
+    "searchBlendedIntentNote": "Each brand's Trends query blends three intents — brand name, location/menu (\"near me\", \"menu\"), and offer (\"offer\", \"coupon\") — to stay above Google's reporting floor. That means the series measures total demand but cannot separate rising brand interest from discount-hunting; a spike could be either.",
+    "mcdonaldsHandleNote": "McDonald's India runs two Instagram accounts — @mcdonalds_india (Westlife Foodworld, West & South) and @mcdonaldsinindia (CPRL, North & East) — operated by different franchisees but one brand to a consumer and one brand in search. Both are pulled and rolled into a single McDonald's profile; a post cross-published to both accounts is deduped on caption + timestamp proximity so it counts once, not twice, in every post-count-based stat, while its real engagement from both audiences still counts in full toward visibility. McDonald's is the only multi-handle brand in the tracked set."
+  },
+  "brands": {
+    "kfc": {
+      "name": "KFC",
+      "parent": "yum",
+      "color": "var(--c-kfc)",
+      "isClient": true,
+      "handleIG": "@kfcindia_official",
+      "handleYT": "UCg5ukNutGtg1KqvWwuc56xw",
+      "dormantSince": null
+    },
+    "pizzahut": {
+      "name": "Pizza Hut",
+      "parent": "yum",
+      "color": "var(--c-pizzahut)",
+      "isClient": false,
+      "handleIG": "@pizzahut_india",
+      "handleYT": "UCOBjFMnb_0rfwV0plAYXsfQ",
+      "dormantSince": null
+    },
+    "tacobell": {
+      "name": "Taco Bell",
+      "parent": "yum",
+      "color": "var(--c-tacobell)",
+      "isClient": false,
+      "handleIG": "@tacobellindia",
+      "handleYT": "UCOjKPr9SdoKhZHZ7CDdg_jg",
+      "dormantSince": null
+    },
+    "mcdonalds_in": {
+      "name": "McDonald's",
+      "parent": "mcdonalds",
+      "color": "var(--c-mcdonalds)",
+      "isClient": false,
+      "handleIG": "@mcdonalds_india / @mcdonaldsinindia",
+      "handleYT": "UCaj66rhgdjzNmIQ6rtcFxzw",
+      "dormantSince": null
+    },
+    "burgerking": {
+      "name": "Burger King",
+      "parent": "rbi",
+      "color": "var(--c-burgerking)",
+      "isClient": false,
+      "handleIG": "@burgerkingindia",
+      "handleYT": null,
+      "dormantSince": null
+    },
+    "dominos": {
+      "name": "Domino's",
+      "parent": "jubilant",
+      "color": "var(--c-dominos)",
+      "isClient": false,
+      "handleIG": "@dominos_india",
+      "handleYT": "@DominosPizzaIndia",
+      "dormantSince": null
+    },
+    "subway": {
+      "name": "Subway",
+      "parent": "subway_group",
+      "color": "var(--c-subway)",
+      "isClient": false,
+      "handleIG": "@subway_india",
+      "handleYT": "@SubwayIndiaSocial",
+      "dormantSince": null
+    }
+  },
+  "portfolios": {
+    "yum": {
+      "name": "Yum! Brands",
+      "members": [
+        "kfc",
+        "pizzahut",
+        "tacobell"
+      ],
+      "color": "var(--c-kfc)",
+      "isClient": true
+    },
+    "mcdonalds": {
+      "name": "McDonald's Corp",
+      "members": [
+        "mcdonalds_in"
+      ],
+      "color": "var(--c-mcdonalds)"
+    },
+    "rbi": {
+      "name": "Restaurant Brands Intl",
+      "members": [
+        "burgerking"
+      ],
+      "color": "var(--c-burgerking)"
+    },
+    "jubilant": {
+      "name": "Jubilant FoodWorks",
+      "members": [
+        "dominos"
+      ],
+      "color": "var(--c-dominos)"
+    },
+    "subway_group": {
+      "name": "Subway",
+      "members": [
+        "subway"
+      ],
+      "color": "var(--c-subway)"
+    }
+  },
+  "untracked": {
+    "id": "untracked",
+    "name": "Other / Untracked",
+    "color": "var(--c-untracked)",
+    "windows": {
+      "7": {
+        "ig": {
+          "organic": 3842,
+          "paid": 0
+        },
+        "yt": {
+          "organic": 0,
+          "paid": 0
+        }
+      },
+      "30": {
+        "ig": {
+          "organic": 16239776,
+          "paid": 0
+        },
+        "yt": {
+          "organic": 0,
+          "paid": 0
+        }
+      },
+      "90": {
+        "ig": {
+          "organic": 83475367,
+          "paid": 0
+        },
+        "yt": {
+          "organic": 0,
+          "paid": 0
+        }
+      }
+    },
+    "prev30": {
+      "ig": {
+        "organic": 56110406,
+        "paid": 0
+      },
+      "yt": {
+        "organic": 0,
+        "paid": 0
+      }
+    }
+  },
+  "profiles": {
+    "kfc": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 22658,
+            "paid": 5573,
+            "followers": 250000,
+            "posts": 6
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 967684,
+            "paid": 1868992,
+            "followers": null,
+            "posts": 11
+          },
+          "yt": {
+            "organic": 113175,
+            "paid": 20033,
+            "followers": 250000,
+            "posts": 27
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 4306390,
+            "paid": 12409783,
+            "followers": null,
+            "posts": 57
+          },
+          "yt": {
+            "organic": 457920,
+            "paid": 440903,
+            "followers": 250000,
+            "posts": 81
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 2067082,
+          "paid": 8039662,
+          "followers": null,
+          "posts": 24
+        },
+        "yt": {
+          "organic": 166111,
+          "paid": 379513,
+          "followers": 250000,
+          "posts": 26
+        }
+      },
+      "formatMix": "video",
+      "vehicleMix": {
+        "new_launch": 0.6053,
+        "value_offer": 0.0263,
+        "lto": 0.0,
+        "brand": 0.3684,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.02,
+        "value_offer": 0.06,
+        "lto": 0.14,
+        "brand": 0.78,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.124,
+        "neu": 0.777,
+        "neg": 0.099
+      },
+      "negDeltaPP": -10.0,
+      "themeShare": {
+        "taste": 0.174,
+        "price": 0.0,
+        "service": 0.066,
+        "delivery": 0.008,
+        "hygiene": 0.008,
+        "other": 0.744
+      },
+      "engagement30": {
+        "likes": 68432,
+        "comments": 1540,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        21.6,
+        24.2,
+        23.8,
+        23.3,
+        30.5,
+        22.6
+      ],
+      "seriesIG": [
+        0.98,
+        0.921,
+        4.098,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        1.805,
+        0.485,
+        1.028,
+        1.017,
+        0.917,
+        0.748
+      ],
+      "commentSample": {
+        "n": 155,
+        "spamRate": 0.219
+      },
+      "baselineDaysActual": 84
+    },
+    "pizzahut": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": 101000,
+            "posts": 0
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 37095,
+            "paid": 0,
+            "followers": null,
+            "posts": 8
+          },
+          "yt": {
+            "organic": 4231,
+            "paid": 17996309,
+            "followers": 101000,
+            "posts": 4
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 156860,
+            "paid": 0,
+            "followers": null,
+            "posts": 26
+          },
+          "yt": {
+            "organic": 5875,
+            "paid": 17996309,
+            "followers": 101000,
+            "posts": 5
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 111653,
+          "paid": 0,
+          "followers": null,
+          "posts": 12
+        },
+        "yt": {
+          "organic": 1644,
+          "paid": 0,
+          "followers": 101000,
+          "posts": 1
+        }
+      },
+      "formatMix": "video",
+      "vehicleMix": {
+        "new_launch": 0.1667,
+        "value_offer": 0.4167,
+        "lto": 0.25,
+        "brand": 0.1667,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.6154,
+        "value_offer": 0.0,
+        "lto": 0.1538,
+        "brand": 0.1538,
+        "delivery": 0.0769,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.273,
+        "neu": 0.273,
+        "neg": 0.455
+      },
+      "negDeltaPP": -6.0,
+      "themeShare": {
+        "taste": 0.182,
+        "price": 0.0,
+        "service": 0.182,
+        "delivery": 0.0,
+        "hygiene": 0.0,
+        "other": 0.636
+      },
+      "engagement30": {
+        "likes": 28566,
+        "comments": 64,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        11.8,
+        3.9,
+        7.1,
+        5.3,
+        6.5,
+        5.6
+      ],
+      "seriesIG": [
+        1.822,
+        4.178,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        0.0,
+        0.0,
+        0.0,
+        6.0,
+        0.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 41,
+        "spamRate": 0.732
+      },
+      "baselineDaysActual": 82
+    },
+    "tacobell": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": 8680,
+            "posts": 0
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 549351,
+            "paid": 9512492,
+            "followers": null,
+            "posts": 53
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": 8680,
+            "posts": 0
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 1027731,
+            "paid": 16188134,
+            "followers": null,
+            "posts": 187
+          },
+          "yt": {
+            "organic": 43092116,
+            "paid": 69889123,
+            "followers": 8680,
+            "posts": 8
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 447315,
+          "paid": 6675642,
+          "followers": null,
+          "posts": 91
+        },
+        "yt": {
+          "organic": 43092116,
+          "paid": 69889123,
+          "followers": 8680,
+          "posts": 8
+        }
+      },
+      "formatMix": "mixed",
+      "vehicleMix": {
+        "new_launch": 0.0189,
+        "value_offer": 0.4906,
+        "lto": 0.1132,
+        "brand": 0.3774,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.1111,
+        "value_offer": 0.5354,
+        "lto": 0.1212,
+        "brand": 0.2323,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 1.0,
+        "neu": 0.0,
+        "neg": 0.0
+      },
+      "negDeltaPP": -13.6,
+      "themeShare": {
+        "taste": 0.375,
+        "price": 0.0,
+        "service": 0.0,
+        "delivery": 0.0,
+        "hygiene": 0.0,
+        "other": 0.625
+      },
+      "engagement30": {
+        "likes": 3612,
+        "comments": 328,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        1.9,
+        1.4,
+        0.1,
+        0.6,
+        0.4,
+        1.6
+      ],
+      "seriesIG": [
+        1.985,
+        3.986,
+        0.029,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 11,
+        "spamRate": 0.273
+      },
+      "baselineDaysActual": 84
+    },
+    "mcdonalds_in": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 2234,
+            "paid": 0,
+            "followers": 50500,
+            "posts": 1
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 949580,
+            "paid": 935150,
+            "followers": null,
+            "posts": 34
+          },
+          "yt": {
+            "organic": 2462,
+            "paid": 0,
+            "followers": 50500,
+            "posts": 2
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 3214311,
+            "paid": 52568739,
+            "followers": null,
+            "posts": 161
+          },
+          "yt": {
+            "organic": 27869,
+            "paid": 145899490,
+            "followers": 50500,
+            "posts": 20
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 1372099,
+          "paid": 46669683,
+          "followers": null,
+          "posts": 63
+        },
+        "yt": {
+          "organic": 25407,
+          "paid": 145899490,
+          "followers": 50500,
+          "posts": 18
+        }
+      },
+      "formatMix": "video",
+      "vehicleMix": {
+        "new_launch": 0.0833,
+        "value_offer": 0.2778,
+        "lto": 0.3056,
+        "brand": 0.3056,
+        "delivery": 0.0,
+        "csr": 0.0278,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.1481,
+        "value_offer": 0.1728,
+        "lto": 0.4444,
+        "brand": 0.2099,
+        "delivery": 0.0,
+        "csr": 0.0247,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.6,
+        "neu": 0.2,
+        "neg": 0.2
+      },
+      "negDeltaPP": 13.1,
+      "themeShare": {
+        "taste": 0.0,
+        "price": 0.067,
+        "service": 0.133,
+        "delivery": 0.0,
+        "hygiene": 0.0,
+        "other": 0.8
+      },
+      "engagement30": {
+        "likes": 43618,
+        "comments": 698,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        3.2,
+        2.0,
+        2.3,
+        1.9,
+        2.3,
+        2.2
+      ],
+      "seriesIG": [
+        2.23,
+        3.368,
+        0.402,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        6.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 21,
+        "spamRate": 0.286
+      },
+      "baselineDaysActual": 83
+    },
+    "burgerking": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 1345080,
+            "paid": 14341242,
+            "followers": null,
+            "posts": 10
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 6500541,
+            "paid": 108747778,
+            "followers": null,
+            "posts": 54
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 3318117,
+          "paid": 94406536,
+          "followers": null,
+          "posts": 25
+        },
+        "yt": {
+          "organic": 0,
+          "paid": 0,
+          "followers": null,
+          "posts": 0
+        }
+      },
+      "formatMix": "mixed",
+      "vehicleMix": {
+        "new_launch": 0.4,
+        "value_offer": 0.0,
+        "lto": 0.2,
+        "brand": 0.3,
+        "delivery": 0.0,
+        "csr": 0.1,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.04,
+        "value_offer": 0.2,
+        "lto": 0.24,
+        "brand": 0.48,
+        "delivery": 0.0,
+        "csr": 0.04,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.8,
+        "neu": 0.1,
+        "neg": 0.1
+      },
+      "negDeltaPP": 10.0,
+      "themeShare": {
+        "taste": 0.7,
+        "price": 0.0,
+        "service": 0.0,
+        "delivery": 0.0,
+        "hygiene": 0.0,
+        "other": 0.3
+      },
+      "engagement30": {
+        "likes": 57964,
+        "comments": 467,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        8.7,
+        6.6,
+        7.1,
+        7.4,
+        9.7,
+        9.8
+      ],
+      "seriesIG": [
+        3.831,
+        2.169,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 21,
+        "spamRate": 0.524
+      },
+      "baselineDaysActual": 90
+    },
+    "dominos": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": 226000,
+            "posts": 0
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 147602,
+            "paid": 154498,
+            "followers": null,
+            "posts": 6
+          },
+          "yt": {
+            "organic": 26974278,
+            "paid": 50656813,
+            "followers": 226000,
+            "posts": 2
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 498805,
+            "paid": 329565,
+            "followers": null,
+            "posts": 44
+          },
+          "yt": {
+            "organic": 62378929,
+            "paid": 113373255,
+            "followers": 226000,
+            "posts": 7
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 211502,
+          "paid": 54788,
+          "followers": null,
+          "posts": 22
+        },
+        "yt": {
+          "organic": 21917512,
+          "paid": 0,
+          "followers": 226000,
+          "posts": 4
+        }
+      },
+      "formatMix": "mixed",
+      "vehicleMix": {
+        "new_launch": 0.625,
+        "value_offer": 0.0,
+        "lto": 0.0,
+        "brand": 0.375,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.2692,
+        "value_offer": 0.1538,
+        "lto": 0.0769,
+        "brand": 0.5,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.182,
+        "neu": 0.273,
+        "neg": 0.545
+      },
+      "negDeltaPP": 5.3,
+      "themeShare": {
+        "taste": 0.227,
+        "price": 0.136,
+        "service": 0.182,
+        "delivery": 0.045,
+        "hygiene": 0.0,
+        "other": 0.409
+      },
+      "engagement30": {
+        "likes": 51151,
+        "comments": 391,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        19.7,
+        14.6,
+        19.6,
+        19.1,
+        19.3,
+        22.8
+      ],
+      "seriesIG": [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 27,
+        "spamRate": 0.185
+      },
+      "baselineDaysActual": 83
+    },
+    "subway": {
+      "windows": {
+        "7": {
+          "ig": {
+            "organic": 0,
+            "paid": 0,
+            "followers": null,
+            "posts": 0
+          },
+          "yt": {
+            "organic": 0,
+            "paid": 0,
+            "followers": 94800,
+            "posts": 0
+          }
+        },
+        "30": {
+          "ig": {
+            "organic": 72203,
+            "paid": 0,
+            "followers": null,
+            "posts": 6
+          },
+          "yt": {
+            "organic": 1099150,
+            "paid": 1010804,
+            "followers": 94800,
+            "posts": 1
+          }
+        },
+        "90": {
+          "ig": {
+            "organic": 131685,
+            "paid": 0,
+            "followers": null,
+            "posts": 18
+          },
+          "yt": {
+            "organic": 1187496,
+            "paid": 1010804,
+            "followers": 94800,
+            "posts": 2
+          }
+        }
+      },
+      "prev30": {
+        "ig": {
+          "organic": 42017,
+          "paid": 0,
+          "followers": null,
+          "posts": 6
+        },
+        "yt": {
+          "organic": 88346,
+          "paid": 0,
+          "followers": 94800,
+          "posts": 1
+        }
+      },
+      "formatMix": "mixed",
+      "vehicleMix": {
+        "new_launch": 0.0,
+        "value_offer": 0.0,
+        "lto": 0.1429,
+        "brand": 0.8571,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "vehiclePrevMix": {
+        "new_launch": 0.1429,
+        "value_offer": 0.0,
+        "lto": 0.0,
+        "brand": 0.8571,
+        "delivery": 0.0,
+        "csr": 0.0,
+        "unclassified": 0.0
+      },
+      "sentiment": {
+        "pos": 0.4,
+        "neu": 0.4,
+        "neg": 0.2
+      },
+      "negDeltaPP": 14.1,
+      "themeShare": {
+        "taste": 0.2,
+        "price": 0.2,
+        "service": 0.0,
+        "delivery": 0.0,
+        "hygiene": 0.2,
+        "other": 0.4
+      },
+      "engagement30": {
+        "likes": 1107,
+        "comments": 29,
+        "shares": null,
+        "saves": null
+      },
+      "search": [
+        8.0,
+        6.8,
+        5.9,
+        5.9,
+        6.9,
+        6.5
+      ],
+      "seriesIG": [
+        4.476,
+        1.524,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "seriesYT": [
+        0.0,
+        0.0,
+        0.0,
+        6.0,
+        0.0,
+        0.0
+      ],
+      "commentSample": {
+        "n": 7,
+        "spamRate": 0.286
+      },
+      "baselineDaysActual": 90
+    }
+  }
+}
