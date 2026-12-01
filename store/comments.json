@@ -26492,6 +26492,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-11-17T12:09:08Z"
+    },
+    {
+      "external_id": "Ugw_kWaW0c8i09Vo2F54AaABAg",
+      "text": "i thoughese bowls were tasty horestly but i bought them once snd extremely terrible experience",
+      "posted_at": "2026-11-30T14:11:50Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-01T21:39:38Z"
     }
   ]
 }
