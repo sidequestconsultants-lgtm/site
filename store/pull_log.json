@@ -3310,5 +3310,41 @@
     "rows_upserted": 7,
     "status": "ok",
     "error": null
+  },
+  {
+    "fn": "pull_youtube",
+    "started_at": "2026-12-08T14:42:46Z",
+    "finished_at": "2026-12-08T14:42:49Z",
+    "rows_in": 122,
+    "rows_upserted": 122,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "pull_instagram",
+    "started_at": "2026-12-08T14:42:49Z",
+    "finished_at": "2026-12-08T14:46:29Z",
+    "rows_in": 80,
+    "rows_upserted": 80,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_posts",
+    "started_at": "2026-12-08T14:46:29Z",
+    "finished_at": "2026-12-08T14:47:17Z",
+    "rows_in": 49,
+    "rows_upserted": 49,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_comments",
+    "started_at": "2026-12-08T14:47:17Z",
+    "finished_at": "2026-12-08T14:57:06Z",
+    "rows_in": 343,
+    "rows_upserted": 287,
+    "status": "warn",
+    "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; tacobell comment batch: Gemini returned 55 results for a batch of 56; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
   }
 ]
