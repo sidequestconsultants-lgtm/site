@@ -3346,5 +3346,41 @@
     "rows_upserted": 287,
     "status": "warn",
     "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; tacobell comment batch: Gemini returned 55 results for a batch of 56; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
+  },
+  {
+    "fn": "pull_youtube",
+    "started_at": "2026-12-09T17:04:47Z",
+    "finished_at": "2026-12-09T17:04:50Z",
+    "rows_in": 122,
+    "rows_upserted": 122,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "pull_instagram",
+    "started_at": "2026-12-09T17:04:50Z",
+    "finished_at": "2026-12-09T17:08:23Z",
+    "rows_in": 81,
+    "rows_upserted": 81,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_posts",
+    "started_at": "2026-12-09T17:08:23Z",
+    "finished_at": "2026-12-09T17:08:32Z",
+    "rows_in": 11,
+    "rows_upserted": 11,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_comments",
+    "started_at": "2026-12-09T17:08:32Z",
+    "finished_at": "2026-12-09T17:09:30Z",
+    "rows_in": 46,
+    "rows_upserted": 4,
+    "status": "warn",
+    "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; kfc comment batch: Gemini API 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n; tacobell comment batch: Gemini returned 55 results for a batch of 56; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
   }
 ]
