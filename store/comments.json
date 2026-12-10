@@ -17855,11 +17855,12 @@
       "posted_at": "2026-12-09T16:43:31Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgztAVcCRRBHd1CeZDF4AaABAg",
@@ -17867,11 +17868,12 @@
       "posted_at": "2026-12-09T16:31:58Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugzoep4LNaGJR1-iZqt4AaABAg",
@@ -17879,11 +17881,12 @@
       "posted_at": "2026-12-09T15:57:42Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwBN2jxsx6tNTTJ0_p4AaABAg",
@@ -17891,11 +17894,12 @@
       "posted_at": "2026-12-09T15:34:24Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxE3sbrJn3CSiXpxWx4AaABAg",
@@ -17903,11 +17907,12 @@
       "posted_at": "2026-12-09T15:23:30Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwH-tX79jgcV0JyWwp4AaABAg",
@@ -17915,11 +17920,12 @@
       "posted_at": "2026-12-09T15:11:09Z",
       "likes": 1,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugx5NHXgXG_ne8ReI_F4AaABAg",
@@ -17927,11 +17933,12 @@
       "posted_at": "2026-12-09T14:59:44Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxVBDkgk-FmRyE38Xl4AaABAg",
@@ -17939,11 +17946,12 @@
       "posted_at": "2026-12-09T12:20:13Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgypJDgScZAV-LYlGyR4AaABAg",
@@ -17951,11 +17959,12 @@
       "posted_at": "2026-12-09T11:51:34Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugx72EEJf2yBPMtbL7F4AaABAg",
@@ -17963,11 +17972,12 @@
       "posted_at": "2026-12-09T11:33:12Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwMNlq_9-NMWinxPDB4AaABAg",
@@ -17975,11 +17985,12 @@
       "posted_at": "2026-12-09T11:25:43Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxfQMiesWe6ERWoAll4AaABAg",
@@ -17987,11 +17998,12 @@
       "posted_at": "2026-12-09T10:51:50Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxgIl8cL7b61zAMePF4AaABAg",
@@ -17999,11 +18011,12 @@
       "posted_at": "2026-12-09T10:44:38Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugz6DMTQwrlveQNP3U14AaABAg",
@@ -18011,11 +18024,12 @@
       "posted_at": "2026-12-09T10:32:13Z",
       "likes": 1,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyXxJFf0dsefnfKIXV4AaABAg",
@@ -18023,11 +18037,12 @@
       "posted_at": "2026-12-09T10:11:57Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgzIIRht0Tshius3VGR4AaABAg",
@@ -18035,11 +18050,12 @@
       "posted_at": "2026-12-09T09:30:09Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugw3VrrOIJ7FCFZXAFZ4AaABAg",
@@ -18047,11 +18063,12 @@
       "posted_at": "2026-12-09T08:56:59Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxSF9Sw-EqyUGE0AcZ4AaABAg",
@@ -18059,11 +18076,12 @@
       "posted_at": "2026-12-09T08:46:52Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyYNBXmjUeHEQ3HYA54AaABAg",
@@ -18071,11 +18089,12 @@
       "posted_at": "2026-12-09T08:46:20Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyYbxzh7pIKhd2VJLh4AaABAg",
@@ -18083,11 +18102,12 @@
       "posted_at": "2026-12-09T08:14:55Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwcVqOA4KAo94EGloR4AaABAg",
@@ -18095,11 +18115,12 @@
       "posted_at": "2026-12-09T08:08:28Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyPNJZO3bP4d8rpCp14AaABAg",
@@ -18107,11 +18128,12 @@
       "posted_at": "2026-12-09T07:38:32Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugy9nEgkzXdYDZWMUXx4AaABAg",
@@ -18119,11 +18141,12 @@
       "posted_at": "2026-12-09T05:40:51Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxXmK_ecTgE1Xj8OCx4AaABAg",
@@ -18131,11 +18154,12 @@
       "posted_at": "2026-12-09T04:34:30Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugy9dnQoyYYjcEANPCJ4AaABAg",
@@ -18143,11 +18167,12 @@
       "posted_at": "2026-12-09T02:24:25Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyzCRlxKvvVCCKfYLx4AaABAg",
@@ -18155,11 +18180,12 @@
       "posted_at": "2026-12-09T02:19:27Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwuaG9nKPxe1GOcvRR4AaABAg",
@@ -18167,11 +18193,12 @@
       "posted_at": "2026-12-09T02:03:28Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugxvk8J-o3gC24M_kax4AaABAg",
@@ -18179,11 +18206,12 @@
       "posted_at": "2026-12-09T01:35:12Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxP1uk5D2wXkzgoHJ54AaABAg",
@@ -18191,11 +18219,12 @@
       "posted_at": "2026-12-09T01:07:43Z",
       "likes": 1,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgzNplVa7bMbHMlRkhl4AaABAg",
@@ -18203,11 +18232,12 @@
       "posted_at": "2026-12-09T00:43:35Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwJ3fv6EKA8a2N2q_R4AaABAg",
@@ -18215,11 +18245,12 @@
       "posted_at": "2026-12-08T22:04:07Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgwORsc_A1-jlMr6bF54AaABAg",
@@ -18227,11 +18258,12 @@
       "posted_at": "2026-12-08T22:03:03Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgyfpnkX_pyoIM1hGO54AaABAg",
@@ -18239,11 +18271,12 @@
       "posted_at": "2026-12-08T19:40:39Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxjBm0ayeplLlbNM_94AaABAg",
@@ -18251,11 +18284,12 @@
       "posted_at": "2026-12-08T18:06:13Z",
       "likes": 1,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgzysDHarT0Gg3ZMWdx4AaABAg",
@@ -18263,11 +18297,12 @@
       "posted_at": "2026-12-08T16:44:21Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgzxPzNAleapUV0l-3l4AaABAg",
@@ -18275,11 +18310,12 @@
       "posted_at": "2026-12-08T16:12:42Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgySrfkwagdHSL_n0Vx4AaABAg",
@@ -18287,11 +18323,12 @@
       "posted_at": "2026-12-08T15:54:49Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxdfPlCue2uWbj9BCd4AaABAg",
@@ -18299,11 +18336,12 @@
       "posted_at": "2026-12-08T15:48:27Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugy-e-E7UwKCE2TGFkJ4AaABAg",
@@ -18311,11 +18349,12 @@
       "posted_at": "2026-12-08T15:33:25Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "UgxZYH-v5fijCwBveER4AaABAg",
@@ -18323,11 +18362,12 @@
       "posted_at": "2026-12-08T15:21:42Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugwll0UxJSNykcQLiMB4AaABAg",
@@ -18335,11 +18375,12 @@
       "posted_at": "2026-12-08T14:55:53Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
     },
     {
       "external_id": "Ugw_4CW-Nm5QVClidaF4AaABAg",
@@ -18347,11 +18388,792 @@
       "posted_at": "2026-12-09T17:06:59Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgzbFmMVVod4LqGGhDB4AaABAg",
+      "text": "Omg..",
+      "posted_at": "2026-12-10T18:27:28Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugxu2UAxtsKnHhEceLB4AaABAg",
+      "text": "but why????",
+      "posted_at": "2026-12-10T17:51:45Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgynDjvlhhaSDQeEjtR4AaABAg",
+      "text": "Respect to them for leaving the comments on 👏 👏 👏",
+      "posted_at": "2026-12-10T17:29:04Z",
+      "likes": 1,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "service",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugwd6msVGbGPy6DCxp54AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T17:10:29Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxuwxIRsqu8AtmYLO94AaABAg",
+      "text": "Has to be a joke right?",
+      "posted_at": "2026-12-10T17:01:25Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxvfzkeOL7y95KmwgZ4AaABAg",
+      "text": "Ts feels disgusting",
+      "posted_at": "2026-12-10T16:58:56Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwBFTvF2-ix25mS0Sh4AaABAg",
+      "text": "What is wrong with u",
+      "posted_at": "2026-12-10T15:48:20Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgzZ5PQHHlbGzPUqAGV4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T15:22:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgznzX5r2MvtxvYJetR4AaABAg",
+      "text": "This is a fake channel",
+      "posted_at": "2026-12-10T14:57:16Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugw8Hl9K-qVjnS4mVWN4AaABAg",
+      "text": "Exactly, no one asked-",
+      "posted_at": "2026-12-10T14:52:10Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxUUvLUIxY7orBIuh14AaABAg",
+      "text": "How will u sit",
+      "posted_at": "2026-12-10T14:47:44Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugz4f_T1nFuf1AeCoeF4AaABAg",
+      "text": "How do u even walk in that thing 😭😭",
+      "posted_at": "2026-12-10T14:34:20Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgzcbIg2ku_7YxjZn154AaABAg",
+      "text": "A revolutionary design with no pockets.. seriously.. those are not even pants..",
+      "posted_at": "2026-12-10T14:29:15Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwJppDhFMIvCZnGw3x4AaABAg",
+      "text": "Burh it looks like it was made of concrete",
+      "posted_at": "2026-12-10T13:56:16Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxiLB6VwIMRfcIsoc94AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T13:27:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugw-no2krPXLEAvxWp94AaABAg",
+      "text": "Are they stable??",
+      "posted_at": "2026-12-10T13:22:35Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxJX3gGOJOUEMfGRa14AaABAg",
+      "text": "Seriously!",
+      "posted_at": "2026-12-10T13:15:37Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwEx4wNVLmcu45V-8d4AaABAg",
+      "text": "Hey KFC Team, I live in Modnimb, Taluka Madha, District Solapur, Maharashtra, India. There is no KFC outlet within 60 kilometers of my area, so I can't travel there to eat. I have never tried KFC in my life, and it is a big dream of mine to taste it. Seeing your new product makes me crave it even more! Could you please fulfill my dream and treat me to something for free? Even if free isn't possible, I am ready to pay—just please give me a chance to try it once. Please KFC bro, thank you! Do reply if possible.",
+      "posted_at": "2026-12-10T13:05:56Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "delivery",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugwh04XI2kuiK5qeNTl4AaABAg",
+      "text": "How to walk when you've put on these cement pants",
+      "posted_at": "2026-12-10T13:00:56Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxPWordABqKY2PIXMZ4AaABAg",
+      "text": "Are we for real rn 😅",
+      "posted_at": "2026-12-10T12:57:01Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwcZ412ApcXT_ymW994AaABAg",
+      "text": "Idk what is the marketing team of kfc is doing nowadays bruh.",
+      "posted_at": "2026-12-10T12:50:21Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "service",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugwpe45JUTN2_xAWKBx4AaABAg",
+      "text": "\"No One Asked!\"\nTHERE'S A REASON WHY",
+      "posted_at": "2026-12-10T12:48:52Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwsdyV3hadl4hONFPl4AaABAg",
+      "text": "Wth happens if it falls on the shirt \n\n\n\nEdit:100 likes",
+      "posted_at": "2026-12-10T12:44:43Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxkFUNC45zkQDQjBwx4AaABAg",
+      "text": "Fuuhhh nahh",
+      "posted_at": "2026-12-10T12:26:13Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxkcxOv-LhGZXFxtRB4AaABAg",
+      "text": "This has to be a joke gng 😭🫡🙏",
+      "posted_at": "2026-12-10T12:22:22Z",
+      "likes": 1,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwvhcarpQ5MfB8fWgR4AaABAg",
+      "text": "That one fake smile",
+      "posted_at": "2026-12-10T12:20:27Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwjLkdYW4-DESAPZ_14AaABAg",
+      "text": "Yo is this real ?",
+      "posted_at": "2026-12-10T11:39:58Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxR3R6vG5hi38NnPu54AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T11:30:43Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyKkMlK_ZbAy8Lnk4Z4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T11:25:54Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwFbh7gKe3coyJskVV4AaABAg",
+      "text": "I thought this was a fake untill I saw the channel name",
+      "posted_at": "2026-12-10T11:20:43Z",
+      "likes": 2,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxMub7rKdXeLhDWPVB4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T11:06:49Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwXChsn0OX0m-0S_GF4AaABAg",
+      "text": "Pure Rage bait🥀",
+      "posted_at": "2026-12-10T11:03:38Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugzv-N_LRPOZ9KaQ4_N4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T10:45:00Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxiOHP7UTfBH_L-u7x4AaABAg",
+      "text": "Ok now sit down",
+      "posted_at": "2026-12-10T10:41:49Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxGroEwtZjn0NFbZe14AaABAg",
+      "text": "That shit looks rock hard😭🥀",
+      "posted_at": "2026-12-10T10:35:56Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugxk37E4n8GfM8JzDK54AaABAg",
+      "text": "We were all happy until you want to sit",
+      "posted_at": "2026-12-10T10:22:25Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgysN7WuZDTUUkQ44ZR4AaABAg",
+      "text": "\" A revolutionary design with no pockets! \" \n\" Unlimited Aura \" \nSorry what",
+      "posted_at": "2026-12-10T10:19:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgzoGCpcTXOxKwN5m8l4AaABAg",
+      "text": "But it's not April fools today it's December",
+      "posted_at": "2026-12-10T09:35:40Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwKQ2tJdcuwfBqTnUJ4AaABAg",
+      "text": "Wtf",
+      "posted_at": "2026-12-10T09:30:17Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugx5x_p0j5Ym5WFJFiN4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T07:57:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugz1CZFP5asKJzX0MOp4AaABAg",
+      "text": "No Youtube, I'm not interested 🥀",
+      "posted_at": "2026-12-10T07:23:42Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwZA1gJVNLI8DM-9Zp4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T06:41:41Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxOvOPAb-TJJCCEcaN4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T06:40:54Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwXGNNijzVT8brLHqp4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-10T06:09:21Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwPRknnX4C10i7bhDV4AaABAg",
+      "text": "what's KFC India be doing✌️😭",
+      "posted_at": "2026-12-10T05:42:58Z",
+      "likes": 1,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwgZfpqTXfyyNquWA94AaABAg",
+      "text": "Cool pants",
+      "posted_at": "2026-12-10T05:24:09Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyejSYcs17HzdvQPHl4AaABAg",
+      "text": "Id rather come naked 🤚",
+      "posted_at": "2026-12-10T05:17:36Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugz6P3nRzC8a1mLwwv94AaABAg",
+      "text": "That looks like fire 🔥",
+      "posted_at": "2026-12-10T04:20:24Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwBIoN0Ts5PeCa7W_h4AaABAg",
+      "text": "Mfc is better",
+      "posted_at": "2026-12-10T04:03:55Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyhAQ-19r4avvUSku14AaABAg",
+      "text": "Peak rage bait",
+      "posted_at": "2026-12-10T03:46:40Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxMW-40OeCyXMzOt4R4AaABAg",
+      "text": "Gen z clothing ideas are fu**ed up",
+      "posted_at": "2026-12-10T03:23:59Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyZqmfm88pbNw0aN8p4AaABAg",
+      "text": "Me walking with those pants",
+      "posted_at": "2026-12-10T03:19:11Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgxDRssvF535azwWnpl4AaABAg",
+      "text": "Bruhhh..🤡",
+      "posted_at": "2026-12-10T03:18:42Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugx4MS9BTsorzjQkC9p4AaABAg",
+      "text": "How do u walk",
+      "posted_at": "2026-12-10T03:17:37Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyMc8aOUYn1E9qqTfx4AaABAg",
+      "text": "How im eating after wearing the pants",
+      "posted_at": "2026-12-10T02:52:10Z",
+      "likes": 2,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "Ugxs_G-2pypaKzv1EVF4AaABAg",
+      "text": "KFC INDIA?????",
+      "posted_at": "2026-12-10T02:22:20Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgwCW8i8VSDqQ78joKd4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-09T22:20:33Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgyHUBLx9nRx3OYQOI54AaABAg",
+      "text": "Ain't nobody gonna wear that🤨",
+      "posted_at": "2026-12-09T22:12:13Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:25Z"
+    },
+    {
+      "external_id": "UgzmlRc83w0Z0L_RrQN4AaABAg",
+      "text": "Omg",
+      "posted_at": "2026-12-09T21:07:54Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:32Z"
+    },
+    {
+      "external_id": "Ugwnfdfw9EZgEUYmp2B4AaABAg",
+      "text": "𝙷𝚘𝚠 𝚍𝚘 𝚞 𝚜𝚒𝚝 𝚍𝚘𝚠𝚗?",
+      "posted_at": "2026-12-09T21:04:51Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:32Z"
     }
   ],
   "pizzahut": [
@@ -20889,6 +21711,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-09T17:08:55Z"
+    },
+    {
+      "external_id": "Ugwo0cfwOeQXMPnKMhl4AaABAg",
+      "text": "This not a pizza this is a warning 😂",
+      "posted_at": "2026-12-10T11:10:25Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:34Z"
     }
   ],
   "tacobell": [
@@ -23459,11 +24294,12 @@
       "posted_at": "2026-12-08T08:22:56Z",
       "likes": 0,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "UgyeUyfGlMMvMP8Mfx14AaABAg",
@@ -23471,11 +24307,12 @@
       "posted_at": "2026-12-06T19:30:08Z",
       "likes": 1,
       "platform": "yt",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18137444254664252",
@@ -23483,11 +24320,12 @@
       "posted_at": "2026-12-02T04:25:57.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18122519464981905",
@@ -23495,11 +24333,12 @@
       "posted_at": "2026-11-26T20:08:24.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18103980656389246",
@@ -23507,11 +24346,12 @@
       "posted_at": "2026-11-25T15:05:18.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18123842590948315",
@@ -23519,11 +24359,12 @@
       "posted_at": "2026-11-19T12:22:48.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18080275250429170",
@@ -23531,11 +24372,12 @@
       "posted_at": "2026-11-19T05:22:28.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18036718070909384",
@@ -23543,11 +24385,12 @@
       "posted_at": "2026-11-19T05:22:19.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18354702505280177",
@@ -23555,11 +24398,12 @@
       "posted_at": "2026-11-19T05:22:10.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "service",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17925538128222997",
@@ -23567,11 +24411,12 @@
       "posted_at": "2026-11-15T02:42:55.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17881525305632500",
@@ -23579,11 +24424,12 @@
       "posted_at": "2026-11-15T02:42:53.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17969789823215304",
@@ -23591,11 +24437,12 @@
       "posted_at": "2026-11-15T02:24:18.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18145703188588441",
@@ -23603,11 +24450,12 @@
       "posted_at": "2026-11-15T02:24:00.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18096102557696168",
@@ -23615,11 +24463,12 @@
       "posted_at": "2026-11-15T02:23:56.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18379906087240221",
@@ -23627,11 +24476,12 @@
       "posted_at": "2026-11-29T08:02:24.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18025359158935888",
@@ -23639,11 +24489,12 @@
       "posted_at": "2026-11-24T10:19:12.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18147518419593767",
@@ -23651,11 +24502,12 @@
       "posted_at": "2026-11-23T02:33:25.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18121330733058285",
@@ -23663,11 +24515,12 @@
       "posted_at": "2026-11-22T17:35:04.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17889376902501607",
@@ -23675,11 +24528,12 @@
       "posted_at": "2026-11-22T00:09:34.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "delivery",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18101006375205954",
@@ -23687,11 +24541,12 @@
       "posted_at": "2026-11-19T05:52:53.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17990711198883452",
@@ -23699,11 +24554,12 @@
       "posted_at": "2026-11-18T10:06:00.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17991643431095466",
@@ -23711,11 +24567,12 @@
       "posted_at": "2026-11-17T03:00:02.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "price",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18136084738782929",
@@ -23723,11 +24580,12 @@
       "posted_at": "2026-11-16T19:26:35.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18163078966500069",
@@ -23735,11 +24593,12 @@
       "posted_at": "2026-11-16T15:34:33.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18112327919623571",
@@ -23747,11 +24606,12 @@
       "posted_at": "2026-11-16T15:13:45.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18399363934206662",
@@ -23759,11 +24619,12 @@
       "posted_at": "2026-11-16T14:51:31.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17967299898230759",
@@ -23771,11 +24632,12 @@
       "posted_at": "2026-11-16T13:05:53.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neg",
+      "theme": "hygiene",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17998539042025092",
@@ -23783,11 +24645,12 @@
       "posted_at": "2026-11-16T12:40:37.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "price",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18116921185843888",
@@ -23795,11 +24658,12 @@
       "posted_at": "2026-11-16T11:14:50.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "price",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18097626908278373",
@@ -23807,11 +24671,12 @@
       "posted_at": "2026-12-01T10:41:56.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18027261428716058",
@@ -23819,11 +24684,12 @@
       "posted_at": "2026-11-30T15:55:21.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18105721523536759",
@@ -23831,11 +24697,12 @@
       "posted_at": "2026-11-30T12:54:40.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18129933677482407",
@@ -23843,11 +24710,12 @@
       "posted_at": "2026-11-30T12:32:19.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "price",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17911721583602382",
@@ -23855,11 +24723,12 @@
       "posted_at": "2026-11-30T12:32:13.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18115146692180271",
@@ -23867,11 +24736,12 @@
       "posted_at": "2026-11-30T11:47:35.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18138361621815016",
@@ -23879,11 +24749,12 @@
       "posted_at": "2026-11-30T11:46:40.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18135486253764075",
@@ -23891,11 +24762,12 @@
       "posted_at": "2026-11-30T11:32:46.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18124997521985764",
@@ -23903,11 +24775,12 @@
       "posted_at": "2026-11-30T11:29:52.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18156349144543643",
@@ -23915,11 +24788,12 @@
       "posted_at": "2026-11-30T11:29:43.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "price",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17968007310212948",
@@ -23927,11 +24801,12 @@
       "posted_at": "2026-11-30T11:19:57.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "delivery",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18046297127837515",
@@ -23939,11 +24814,12 @@
       "posted_at": "2026-12-03T14:36:15.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18003811899009912",
@@ -23951,11 +24827,12 @@
       "posted_at": "2026-12-03T14:18:28.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18056470877820276",
@@ -23963,11 +24840,12 @@
       "posted_at": "2026-12-03T06:39:32.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18119553077605537",
@@ -23975,11 +24853,12 @@
       "posted_at": "2026-12-02T07:26:15.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18001232052048818",
@@ -23987,11 +24866,12 @@
       "posted_at": "2026-12-01T17:54:08.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "price",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18138443122740942",
@@ -23999,11 +24879,12 @@
       "posted_at": "2026-12-01T13:47:49.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18004696884047392",
@@ -24011,11 +24892,12 @@
       "posted_at": "2026-12-01T08:58:07.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18143145910553173",
@@ -24023,11 +24905,12 @@
       "posted_at": "2026-12-01T08:21:21.000Z",
       "likes": 2,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18006824148043625",
@@ -24035,11 +24918,12 @@
       "posted_at": "2026-12-01T08:13:41.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18101146415113857",
@@ -24047,11 +24931,12 @@
       "posted_at": "2026-12-01T07:49:51.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "neu",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18019515578976421",
@@ -24059,11 +24944,12 @@
       "posted_at": "2026-12-01T07:49:40.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18211997782375489",
@@ -24071,11 +24957,12 @@
       "posted_at": "2026-12-01T05:38:10.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18110447504632658",
@@ -24083,11 +24970,12 @@
       "posted_at": "2026-11-30T21:27:00.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "17965449248996755",
@@ -24095,11 +24983,12 @@
       "posted_at": "2026-11-30T17:20:38.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18081694991743462",
@@ -24107,11 +24996,12 @@
       "posted_at": "2026-11-30T16:59:57.000Z",
       "likes": 1,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     },
     {
       "external_id": "18105163439385204",
@@ -24119,11 +25009,12 @@
       "posted_at": "2026-11-20T04:00:04.000Z",
       "likes": 0,
       "platform": "ig",
-      "spam": null,
-      "polarity": null,
-      "theme": null,
-      "language": null,
-      "model_version": null
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:40:58Z"
     }
   ],
   "mcdonalds_in": [
@@ -32879,6 +33770,19 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-09T17:09:30Z"
+    },
+    {
+      "external_id": "UgyPQSs_YxYwSJjZaFV4AaABAg",
+      "text": "Honestly, this is beautiful Sending good vibes!",
+      "posted_at": "2026-12-10T13:53:14Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-10T18:41:13Z"
     }
   ],
   "subway": [
