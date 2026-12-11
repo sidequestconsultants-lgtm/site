@@ -1888,7 +1888,7 @@
     ]
   },
   "2026-12": {
-    "units_usd": 4.5,
+    "units_usd": 4.743,
     "calls": [
       {
         "fn": "pull_instagram",
@@ -2585,6 +2585,54 @@
         "at": "2026-12-10T18:40:02Z",
         "results": 5,
         "estimated_usd": 0.015
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:54:32Z",
+        "results": 12,
+        "estimated_usd": 0.036
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:54:45Z",
+        "results": 4,
+        "estimated_usd": 0.012
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:55:15Z",
+        "results": 22,
+        "estimated_usd": 0.066
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:55:52Z",
+        "results": 10,
+        "estimated_usd": 0.03
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:56:04Z",
+        "results": 9,
+        "estimated_usd": 0.027
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:56:15Z",
+        "results": 10,
+        "estimated_usd": 0.03
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:56:26Z",
+        "results": 8,
+        "estimated_usd": 0.024
+      },
+      {
+        "fn": "pull_instagram",
+        "at": "2026-12-11T19:56:40Z",
+        "results": 6,
+        "estimated_usd": 0.018
       }
     ]
   }
