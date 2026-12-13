@@ -3490,5 +3490,41 @@
     "rows_upserted": 61,
     "status": "warn",
     "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; tacobell/yt:hwPSpbuIF5M: fetch failed: YouTube commentThreads failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:EfkLsZ-hNts: fetch failed: YouTube commentThreads failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid; dominos/yt:nhAU1O8qo3g: fetch failed: YouTube commentThreads failed: 400 {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The API server failed to successfully process the request. While this can be a transient error, it usually indicates that the request's input is invalid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
+  },
+  {
+    "fn": "pull_youtube",
+    "started_at": "2026-12-13T18:06:00Z",
+    "finished_at": "2026-12-13T18:06:04Z",
+    "rows_in": 122,
+    "rows_upserted": 122,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "pull_instagram",
+    "started_at": "2026-12-13T18:06:04Z",
+    "finished_at": "2026-12-13T18:08:02Z",
+    "rows_in": 79,
+    "rows_upserted": 79,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_posts",
+    "started_at": "2026-12-13T18:08:02Z",
+    "finished_at": "2026-12-13T18:08:03Z",
+    "rows_in": 4,
+    "rows_upserted": 4,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_comments",
+    "started_at": "2026-12-13T18:08:03Z",
+    "finished_at": "2026-12-13T18:08:16Z",
+    "rows_in": 60,
+    "rows_upserted": 60,
+    "status": "warn",
+    "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
   }
 ]
