@@ -3526,5 +3526,41 @@
     "rows_upserted": 60,
     "status": "warn",
     "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
+  },
+  {
+    "fn": "pull_youtube",
+    "started_at": "2026-12-14T19:45:09Z",
+    "finished_at": "2026-12-14T19:45:15Z",
+    "rows_in": 121,
+    "rows_upserted": 121,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "pull_instagram",
+    "started_at": "2026-12-14T19:45:15Z",
+    "finished_at": "2026-12-14T19:47:43Z",
+    "rows_in": 68,
+    "rows_upserted": 68,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_posts",
+    "started_at": "2026-12-14T19:47:43Z",
+    "finished_at": "2026-12-14T19:47:49Z",
+    "rows_in": 6,
+    "rows_upserted": 6,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "fn": "classify_comments",
+    "started_at": "2026-12-14T19:47:49Z",
+    "finished_at": "2026-12-14T19:48:12Z",
+    "rows_in": 43,
+    "rows_upserted": 43,
+    "status": "warn",
+    "error": "kfc/yt:rKcawcs5Xvw: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:KU7m8Ufu2XM: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; dominos/yt:3w_9Zm0ayWQ: fetch failed: YouTube commentThreads failed: 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"The video identified by the \\u003ccode\\u003e\\u003ca href=\\\"/youtube/data/reference/rest/v3/commentThreads/list#body.QUERY_PARAMETERS.video_id\\\"\\u003evid; Instagram comment fetching skipped — over $4.00/mo ceiling"
   }
 ]
