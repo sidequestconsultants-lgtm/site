@@ -22710,6 +22710,90 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-17T10:12:54Z"
+    },
+    {
+      "external_id": "Ugyl7QOnkNnnHquSRld4AaABAg",
+      "text": "How to can u walk",
+      "posted_at": "2026-12-18T09:35:46Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "UgwhMGaefy2eXvlwJpF4AaABAg",
+      "text": "Are they serious",
+      "posted_at": "2026-12-18T08:46:01Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "UgxoU2kn5iiIxK2NWWp4AaABAg",
+      "text": "🤯",
+      "posted_at": "2026-12-18T08:04:33Z",
+      "likes": 1,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "Ugxp95BGeIJo1QxBjjF4AaABAg",
+      "text": "Saitan is h happy.",
+      "posted_at": "2026-12-18T06:15:44Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "UgzHBMzByWjeOr-7LuF4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-17T17:34:26Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "UgyR4dj11uWtG0nB52V4AaABAg",
+      "text": "",
+      "posted_at": "2026-12-17T13:23:16Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
+    },
+    {
+      "external_id": "UgzLqYD41WCCNDwRcaJ4AaABAg",
+      "text": "🤮",
+      "posted_at": "2026-12-17T11:40:38Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": null,
+      "polarity": null,
+      "theme": null,
+      "language": null,
+      "model_version": null
     }
   ],
   "pizzahut": [
