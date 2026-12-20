@@ -22970,6 +22970,58 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-19T09:28:58Z"
+    },
+    {
+      "external_id": "Ugzr5NwRq2YQkcfw7V54AaABAg",
+      "text": "WFT did i jus saw...💔😭",
+      "posted_at": "2026-12-19T16:34:40Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-20T09:37:05Z"
+    },
+    {
+      "external_id": "UgzW8FU5H9fDHprg5OV4AaABAg",
+      "text": "It was funny until I saw the channel name",
+      "posted_at": "2026-12-19T15:54:39Z",
+      "likes": 1,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-20T09:37:05Z"
+    },
+    {
+      "external_id": "UgxcvYNfqeWpnsyckGN4AaABAg",
+      "text": "wtf",
+      "posted_at": "2026-12-19T11:59:40Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-20T09:37:05Z"
+    },
+    {
+      "external_id": "UgwKsDvlMFqIZEYsUBJ4AaABAg",
+      "text": "Its looking more like a collaboration with rengoku😂😂😂",
+      "posted_at": "2026-12-19T11:26:48Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "taste",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-20T09:37:05Z"
     }
   ],
   "pizzahut": [
