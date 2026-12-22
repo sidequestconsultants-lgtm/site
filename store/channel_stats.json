@@ -1,10 +1,10 @@
 {
   "kfc": {
     "yt": {
-      "followers": 251000,
-      "video_count": 1705,
+      "followers": 252000,
+      "video_count": 1706,
       "channel_id": "UCg5ukNutGtg1KqvWwuc56xw",
-      "updated_at": "2026-12-21T10:57:09Z"
+      "updated_at": "2026-12-22T10:32:58Z"
     }
   },
   "pizzahut": {
@@ -12,7 +12,7 @@
       "followers": 101000,
       "video_count": 433,
       "channel_id": "UCOBjFMnb_0rfwV0plAYXsfQ",
-      "updated_at": "2026-12-21T10:57:10Z"
+      "updated_at": "2026-12-22T10:32:59Z"
     }
   },
   "tacobell": {
@@ -20,23 +20,23 @@
       "followers": 8690,
       "video_count": 238,
       "channel_id": "UCOjKPr9SdoKhZHZ7CDdg_jg",
-      "updated_at": "2026-12-21T10:57:11Z"
+      "updated_at": "2026-12-22T10:33:00Z"
     }
   },
   "mcdonalds_in": {
     "yt": {
       "followers": 50600,
-      "video_count": 876,
+      "video_count": 877,
       "channel_id": "UCaj66rhgdjzNmIQ6rtcFxzw",
-      "updated_at": "2026-12-21T10:57:11Z"
+      "updated_at": "2026-12-22T10:33:00Z"
     }
   },
   "dominos": {
     "yt": {
       "followers": 226000,
-      "video_count": 921,
+      "video_count": 922,
       "channel_id": "UCUl-rHjymc7iLfpe_1dG9WA",
-      "updated_at": "2026-12-21T10:57:12Z"
+      "updated_at": "2026-12-22T10:33:01Z"
     }
   },
   "subway": {
@@ -44,7 +44,7 @@
       "followers": 94800,
       "video_count": 88,
       "channel_id": "UC0PAhuIa0l5UJu8OvpMt5oQ",
-      "updated_at": "2026-12-21T10:57:12Z"
+      "updated_at": "2026-12-22T10:33:01Z"
     }
   }
 }
