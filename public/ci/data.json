@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updated": "24 DEC 16:14 IST",
-    "updatedISO": "2026-12-24T10:44:42Z",
+    "updated": "25 DEC 16:23 IST",
+    "updatedISO": "2026-12-25T10:53:22Z",
     "spamRateBase": 0.61,
     "handles": {
       "kfc": {
@@ -86,29 +86,29 @@
       "youtube": {
         "status": "ok",
         "detail": null,
-        "lastRun": "2026-12-24T10:44:32Z",
-        "rowsUpserted": 125
+        "lastRun": "2026-12-25T10:53:09Z",
+        "rowsUpserted": 126
       },
       "instagram": {
         "status": "quota_exhausted",
         "detail": "kfc: Apify quota exhausted (403) for handle=kfcindia_official: {\n  \"error\": {\n    \"type\": \"platform-feature-disabled\",\n    \"message\": \"Monthly usage hard limit exceeded\"\n  }\n}. Skipping remaining brands for this run — credit won't recover mid-run.",
-        "lastRun": "2026-12-24T10:44:33Z",
+        "lastRun": "2026-12-25T10:53:10Z",
         "rowsUpserted": 0
       },
       "classification": {
         "status": "ok",
         "detail": null,
-        "lastRun": "2026-12-24T10:44:42Z",
+        "lastRun": "2026-12-25T10:53:22Z",
         "pendingPosts": 0,
         "pendingComments": 0
       }
     },
     "untrackedShareAssumption": 0.112,
     "commentSample": {
-      "n": 862,
-      "spamRate": 0.175,
-      "ytShare": 0.796,
-      "igShare": 0.204
+      "n": 847,
+      "spamRate": 0.174,
+      "ytShare": 0.805,
+      "igShare": 0.195
     },
     "excluded": {},
     "logoSvg": "<svg viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M12 1.5 22 7v10l-10 5.5L2 17V7L12 1.5Z\" stroke=\"url(#lg)\" stroke-width=\"1.3\"/><circle cx=\"12\" cy=\"12\" r=\"3.1\" fill=\"var(--cyan)\"/><defs><linearGradient id=\"lg\" x1=\"2\" y1=\"1.5\" x2=\"22\" y2=\"22.5\"><stop stop-color=\"var(--violet)\"/><stop offset=\"1\" stop-color=\"var(--cyan)\"/></linearGradient></defs></svg>",
@@ -316,7 +316,7 @@
     "windows": {
       "7": {
         "ig": {
-          "organic": 111131,
+          "organic": 199277,
           "paid": 0
         },
         "yt": {
@@ -326,7 +326,7 @@
       },
       "30": {
         "ig": {
-          "organic": 68537076,
+          "organic": 68795823,
           "paid": 0
         },
         "yt": {
@@ -336,7 +336,7 @@
       },
       "90": {
         "ig": {
-          "organic": 169983054,
+          "organic": 170606587,
           "paid": 0
         },
         "yt": {
@@ -347,7 +347,7 @@
     },
     "prev30": {
       "ig": {
-        "organic": 62446761,
+        "organic": 62851254,
         "paid": 0
       },
       "yt": {
@@ -367,36 +367,36 @@
             "posts": 0
           },
           "yt": {
-            "organic": 7649,
+            "organic": 13659,
             "paid": 0,
             "followers": 252000,
-            "posts": 4
+            "posts": 5
           }
         },
         "30": {
           "ig": {
-            "organic": 1967127,
-            "paid": 10858674,
+            "organic": 1872093,
+            "paid": 10857282,
             "followers": null,
-            "posts": 21
+            "posts": 20
           },
           "yt": {
-            "organic": 108806,
-            "paid": 518628,
+            "organic": 104954,
+            "paid": 521845,
             "followers": 252000,
-            "posts": 22
+            "posts": 23
           }
         },
         "90": {
           "ig": {
-            "organic": 6955925,
-            "paid": 31219854,
+            "organic": 6912979,
+            "paid": 31214006,
             "followers": null,
-            "posts": 73
+            "posts": 72
           },
           "yt": {
-            "organic": 456911,
-            "paid": 923910,
+            "organic": 439468,
+            "paid": 942958,
             "followers": 252000,
             "posts": 76
           }
@@ -404,22 +404,22 @@
       },
       "prev30": {
         "ig": {
-          "organic": 2800984,
-          "paid": 19128473,
+          "organic": 2899924,
+          "paid": 19125966,
           "followers": null,
-          "posts": 26
+          "posts": 27
         },
         "yt": {
-          "organic": 124154,
-          "paid": 14646,
+          "organic": 134473,
+          "paid": 15083,
           "followers": 252000,
-          "posts": 24
+          "posts": 25
         }
       },
       "formatMix": "video",
       "vehicleMix": {
-        "new_launch": 0.7674,
-        "value_offer": 0.1163,
+        "new_launch": 0.7907,
+        "value_offer": 0.093,
         "lto": 0.0,
         "brand": 0.1163,
         "delivery": 0.0,
@@ -427,22 +427,22 @@
         "unclassified": 0.0
       },
       "vehiclePrevMix": {
-        "new_launch": 0.58,
-        "value_offer": 0.04,
-        "lto": 0.02,
-        "brand": 0.36,
+        "new_launch": 0.5769,
+        "value_offer": 0.0577,
+        "lto": 0.0192,
+        "brand": 0.3462,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
       },
       "sentiment": {
         "pos": 0.042,
-        "neu": 0.637,
-        "neg": 0.321
+        "neu": 0.636,
+        "neg": 0.322
       },
-      "negDeltaPP": 23.1,
+      "negDeltaPP": 23.3,
       "themeShare": {
-        "taste": 0.056,
+        "taste": 0.057,
         "price": 0.011,
         "service": 0.021,
         "delivery": 0.0,
@@ -450,8 +450,8 @@
         "other": 0.903
       },
       "engagement30": {
-        "likes": 258507,
-        "comments": 4062,
+        "likes": 258081,
+        "comments": 3898,
         "shares": null,
         "saves": null
       },
@@ -464,24 +464,24 @@
         29.1
       ],
       "seriesIG": [
-        1.512,
-        0.332,
-        3.957,
-        0.199,
+        1.478,
+        0.394,
+        3.954,
+        0.174,
         0.0,
         0.0
       ],
       "seriesYT": [
-        0.39,
-        4.747,
-        0.275,
-        0.47,
-        0.062,
-        0.057
+        0.298,
+        4.832,
+        0.238,
+        0.437,
+        0.085,
+        0.11
       ],
       "commentSample": {
-        "n": 740,
-        "spamRate": 0.162
+        "n": 736,
+        "spamRate": 0.16
       },
       "baselineDaysActual": 90
     },
@@ -523,8 +523,8 @@
             "posts": 34
           },
           "yt": {
-            "organic": 7110,
-            "paid": 22995590,
+            "organic": 7185,
+            "paid": 22995694,
             "followers": 101000,
             "posts": 5
           }
@@ -532,14 +532,14 @@
       },
       "prev30": {
         "ig": {
-          "organic": 76259,
+          "organic": 60866,
           "paid": 0,
           "followers": null,
-          "posts": 17
+          "posts": 16
         },
         "yt": {
-          "organic": 5259,
-          "paid": 22995590,
+          "organic": 5322,
+          "paid": 22995694,
           "followers": 101000,
           "posts": 4
         }
@@ -555,27 +555,27 @@
         "unclassified": 0.0
       },
       "vehiclePrevMix": {
-        "new_launch": 0.381,
-        "value_offer": 0.2381,
-        "lto": 0.1905,
-        "brand": 0.1905,
+        "new_launch": 0.35,
+        "value_offer": 0.25,
+        "lto": 0.2,
+        "brand": 0.2,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
       },
       "sentiment": {
-        "pos": 0.4,
-        "neu": 0.4,
-        "neg": 0.2
+        "pos": 0.357,
+        "neu": 0.429,
+        "neg": 0.214
       },
-      "negDeltaPP": -28.5,
+      "negDeltaPP": -28.6,
       "themeShare": {
-        "taste": 0.2,
-        "price": 0.133,
-        "service": 0.133,
+        "taste": 0.143,
+        "price": 0.143,
+        "service": 0.143,
         "delivery": 0.0,
         "hygiene": 0.0,
-        "other": 0.533
+        "other": 0.571
       },
       "engagement30": {
         "likes": 652,
@@ -594,8 +594,8 @@
       "seriesIG": [
         0.978,
         1.278,
-        1.428,
-        2.316,
+        2.086,
+        1.658,
         0.0,
         0.0
       ],
@@ -608,8 +608,8 @@
         0.0
       ],
       "commentSample": {
-        "n": 22,
-        "spamRate": 0.318
+        "n": 20,
+        "spamRate": 0.3
       },
       "baselineDaysActual": 90
     },
@@ -623,7 +623,7 @@
             "posts": 0
           },
           "yt": {
-            "organic": 2421,
+            "organic": 2447,
             "paid": 0,
             "followers": 8690,
             "posts": 3
@@ -631,13 +631,13 @@
         },
         "30": {
           "ig": {
-            "organic": 790927,
+            "organic": 769508,
             "paid": 15912672,
             "followers": null,
-            "posts": 49
+            "posts": 46
           },
           "yt": {
-            "organic": 2421,
+            "organic": 2447,
             "paid": 0,
             "followers": 8690,
             "posts": 3
@@ -648,11 +648,11 @@
             "organic": 2241930,
             "paid": 31822333,
             "followers": null,
-            "posts": 222
+            "posts": 220
           },
           "yt": {
-            "organic": 7418,
-            "paid": 112976540,
+            "organic": 7463,
+            "paid": 112976531,
             "followers": 8690,
             "posts": 11
           }
@@ -660,10 +660,10 @@
       },
       "prev30": {
         "ig": {
-          "organic": 908737,
+          "organic": 930156,
           "paid": 13230788,
           "followers": null,
-          "posts": 87
+          "posts": 88
         },
         "yt": {
           "organic": 0,
@@ -674,19 +674,19 @@
       },
       "formatMix": "mixed",
       "vehicleMix": {
-        "new_launch": 0.0962,
-        "value_offer": 0.25,
-        "lto": 0.1346,
-        "brand": 0.5192,
+        "new_launch": 0.102,
+        "value_offer": 0.2653,
+        "lto": 0.1429,
+        "brand": 0.4898,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
       },
       "vehiclePrevMix": {
-        "new_launch": 0.0805,
-        "value_offer": 0.4023,
-        "lto": 0.092,
-        "brand": 0.4253,
+        "new_launch": 0.0682,
+        "value_offer": 0.3864,
+        "lto": 0.0909,
+        "brand": 0.4545,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
@@ -706,8 +706,8 @@
         "other": 0.276
       },
       "engagement30": {
-        "likes": 17442,
-        "comments": 452,
+        "likes": 17358,
+        "comments": 449,
         "shares": null,
         "saves": null
       },
@@ -720,11 +720,11 @@
         1.2
       ],
       "seriesIG": [
-        0.051,
-        3.685,
-        0.953,
-        1.121,
-        0.191,
+        1.421,
+        2.583,
+        0.929,
+        1.061,
+        0.006,
         0.0
       ],
       "seriesYT": [
@@ -732,8 +732,8 @@
         0.0,
         0.0,
         0.0,
-        3.375,
-        2.625
+        5.777,
+        0.223
       ],
       "commentSample": {
         "n": 32,
@@ -751,91 +751,91 @@
             "posts": 0
           },
           "yt": {
-            "organic": 131,
-            "paid": 0,
+            "organic": 8080,
+            "paid": 11868,
             "followers": 50600,
-            "posts": 1
+            "posts": 2
           }
         },
         "30": {
           "ig": {
-            "organic": 971519,
-            "paid": 14425012,
+            "organic": 927977,
+            "paid": 14423728,
             "followers": null,
-            "posts": 29
+            "posts": 28
           },
           "yt": {
-            "organic": 4469,
-            "paid": 31579714,
+            "organic": 30712,
+            "paid": 33113698,
             "followers": 50600,
             "posts": 6
           }
         },
         "90": {
           "ig": {
-            "organic": 4450184,
-            "paid": 157247664,
+            "organic": 4416641,
+            "paid": 157243084,
             "followers": null,
-            "posts": 158
+            "posts": 155
           },
           "yt": {
-            "organic": 23930,
-            "paid": 177487382,
+            "organic": 120078,
+            "paid": 178974157,
             "followers": 50600,
-            "posts": 25
+            "posts": 26
           }
         }
       },
       "prev30": {
         "ig": {
-          "organic": 2278327,
-          "paid": 103132008,
+          "organic": 2273579,
+          "paid": 103129632,
           "followers": null,
           "posts": 70
         },
         "yt": {
-          "organic": 5148,
-          "paid": 22879036,
+          "organic": 28689,
+          "paid": 22878173,
           "followers": 50600,
           "posts": 5
         }
       },
       "formatMix": "video",
       "vehicleMix": {
-        "new_launch": 0.2,
-        "value_offer": 0.0857,
-        "lto": 0.2857,
-        "brand": 0.3714,
-        "delivery": 0.0286,
-        "csr": 0.0286,
+        "new_launch": 0.1765,
+        "value_offer": 0.0588,
+        "lto": 0.2941,
+        "brand": 0.4118,
+        "delivery": 0.0294,
+        "csr": 0.0294,
         "unclassified": 0.0
       },
       "vehiclePrevMix": {
-        "new_launch": 0.1067,
-        "value_offer": 0.2667,
-        "lto": 0.24,
-        "brand": 0.36,
+        "new_launch": 0.12,
+        "value_offer": 0.28,
+        "lto": 0.2267,
+        "brand": 0.3467,
         "delivery": 0.0133,
         "csr": 0.0133,
         "unclassified": 0.0
       },
       "sentiment": {
-        "pos": 0.633,
-        "neu": 0.267,
-        "neg": 0.1
+        "pos": 0.667,
+        "neu": 0.25,
+        "neg": 0.083
       },
-      "negDeltaPP": -7.6,
+      "negDeltaPP": -12.8,
       "themeShare": {
-        "taste": 0.033,
-        "price": 0.033,
-        "service": 0.033,
+        "taste": 0.042,
+        "price": 0.042,
+        "service": 0.0,
         "delivery": 0.0,
         "hygiene": 0.0,
-        "other": 0.9
+        "other": 0.917
       },
       "engagement30": {
-        "likes": 72833,
-        "comments": 1745,
+        "likes": 72695,
+        "comments": 1736,
         "shares": null,
         "saves": null
       },
@@ -848,24 +848,24 @@
         1.9
       ],
       "seriesIG": [
-        0.082,
-        5.148,
-        0.341,
-        0.402,
-        0.027,
+        5.145,
+        0.274,
+        0.358,
+        0.223,
+        0.0,
         0.0
       ],
       "seriesYT": [
-        0.001,
         0.0,
         0.0,
-        5.999,
+        5.994,
         0.0,
-        0.0
+        0.002,
+        0.004
       ],
       "commentSample": {
-        "n": 36,
-        "spamRate": 0.167
+        "n": 30,
+        "spamRate": 0.2
       },
       "baselineDaysActual": 90
     },
@@ -887,10 +887,10 @@
         },
         "30": {
           "ig": {
-            "organic": 41695474,
-            "paid": 421176336,
+            "organic": 41929300,
+            "paid": 420942505,
             "followers": null,
-            "posts": 17
+            "posts": 16
           },
           "yt": {
             "organic": 0,
@@ -901,10 +901,10 @@
         },
         "90": {
           "ig": {
-            "organic": 95919401,
-            "paid": 542980476,
+            "organic": 96061295,
+            "paid": 542551786,
             "followers": null,
-            "posts": 63
+            "posts": 62
           },
           "yt": {
             "organic": 0,
@@ -916,8 +916,8 @@
       },
       "prev30": {
         "ig": {
-          "organic": 51672098,
-          "paid": 121804140,
+          "organic": 51866953,
+          "paid": 121609281,
           "followers": null,
           "posts": 23
         },
@@ -930,10 +930,10 @@
       },
       "formatMix": "mixed",
       "vehicleMix": {
-        "new_launch": 0.2353,
+        "new_launch": 0.25,
         "value_offer": 0.0,
-        "lto": 0.5882,
-        "brand": 0.1765,
+        "lto": 0.625,
+        "brand": 0.125,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
@@ -962,8 +962,8 @@
         "other": 0.75
       },
       "engagement30": {
-        "likes": 206145,
-        "comments": 893,
+        "likes": 203632,
+        "comments": 863,
         "shares": null,
         "saves": null
       },
@@ -976,11 +976,11 @@
         7.8
       ],
       "seriesIG": [
-        1.977,
-        1.439,
-        2.275,
-        0.308,
-        0.001,
+        2.04,
+        1.377,
+        2.461,
+        0.122,
+        0.0,
         0.0
       ],
       "seriesYT": [
@@ -1007,7 +1007,7 @@
             "posts": 0
           },
           "yt": {
-            "organic": 870906,
+            "organic": 1543926,
             "paid": 0,
             "followers": 226000,
             "posts": 1
@@ -1018,10 +1018,10 @@
             "organic": 423474,
             "paid": 908832,
             "followers": null,
-            "posts": 15
+            "posts": 14
           },
           "yt": {
-            "organic": 1734730,
+            "organic": 2409857,
             "paid": 0,
             "followers": 226000,
             "posts": 5
@@ -1035,8 +1035,8 @@
             "posts": 54
           },
           "yt": {
-            "organic": 6414650,
-            "paid": 133480083,
+            "organic": 8375371,
+            "paid": 134651987,
             "followers": 226000,
             "posts": 11
           }
@@ -1050,48 +1050,48 @@
           "posts": 17
         },
         "yt": {
-          "organic": 1741812,
-          "paid": 114499752,
+          "organic": 2384608,
+          "paid": 116314429,
           "followers": 226000,
           "posts": 2
         }
       },
       "formatMix": "mixed",
       "vehicleMix": {
-        "new_launch": 0.3,
-        "value_offer": 0.1,
-        "lto": 0.05,
-        "brand": 0.5,
-        "delivery": 0.05,
+        "new_launch": 0.3158,
+        "value_offer": 0.1053,
+        "lto": 0.0526,
+        "brand": 0.4737,
+        "delivery": 0.0526,
         "csr": 0.0,
         "unclassified": 0.0
       },
       "vehiclePrevMix": {
-        "new_launch": 0.4211,
+        "new_launch": 0.3684,
         "value_offer": 0.0,
         "lto": 0.0526,
-        "brand": 0.5263,
+        "brand": 0.5789,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
       },
       "sentiment": {
-        "pos": 0.417,
+        "pos": 0.4,
         "neu": 0.0,
-        "neg": 0.583
+        "neg": 0.6
       },
-      "negDeltaPP": 3.6,
+      "negDeltaPP": 4.4,
       "themeShare": {
-        "taste": 0.25,
-        "price": 0.083,
-        "service": 0.333,
-        "delivery": 0.167,
+        "taste": 0.2,
+        "price": 0.0,
+        "service": 0.4,
+        "delivery": 0.2,
         "hygiene": 0.0,
-        "other": 0.167
+        "other": 0.2
       },
       "engagement30": {
-        "likes": 36424,
-        "comments": 550,
+        "likes": 35778,
+        "comments": 503,
         "shares": null,
         "saves": null
       },
@@ -1107,21 +1107,21 @@
         0.772,
         0.652,
         4.402,
-        0.0,
         0.174,
+        0.0,
         0.0
       ],
       "seriesYT": [
         0.0,
-        2.988,
+        2.156,
         0.0,
         0.0,
         0.0,
-        3.012
+        3.844
       ],
       "commentSample": {
-        "n": 15,
-        "spamRate": 0.2
+        "n": 12,
+        "spamRate": 0.167
       },
       "baselineDaysActual": 90
     },
@@ -1143,10 +1143,10 @@
         },
         "30": {
           "ig": {
-            "organic": 194780,
+            "organic": 174201,
             "paid": 0,
             "followers": null,
-            "posts": 12
+            "posts": 11
           },
           "yt": {
             "organic": 0,
@@ -1163,8 +1163,8 @@
             "posts": 33
           },
           "yt": {
-            "organic": 8523186,
-            "paid": 8346374,
+            "organic": 8823221,
+            "paid": 8646409,
             "followers": 94800,
             "posts": 2
           }
@@ -1172,24 +1172,24 @@
       },
       "prev30": {
         "ig": {
-          "organic": 203552,
+          "organic": 224131,
           "paid": 0,
           "followers": null,
-          "posts": 15
+          "posts": 16
         },
         "yt": {
-          "organic": 8434780,
-          "paid": 8346374,
+          "organic": 8734815,
+          "paid": 8646409,
           "followers": 94800,
           "posts": 1
         }
       },
       "formatMix": "mixed",
       "vehicleMix": {
-        "new_launch": 0.0833,
+        "new_launch": 0.0909,
         "value_offer": 0.0,
-        "lto": 0.0833,
-        "brand": 0.8333,
+        "lto": 0.0909,
+        "brand": 0.8182,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
@@ -1197,8 +1197,8 @@
       "vehiclePrevMix": {
         "new_launch": 0.0,
         "value_offer": 0.0,
-        "lto": 0.0625,
-        "brand": 0.9375,
+        "lto": 0.0588,
+        "brand": 0.9412,
         "delivery": 0.0,
         "csr": 0.0,
         "unclassified": 0.0
@@ -1208,7 +1208,7 @@
         "neu": 0.0,
         "neg": 1.0
       },
-      "negDeltaPP": 87.5,
+      "negDeltaPP": 83.3,
       "themeShare": {
         "taste": 1.0,
         "price": 0.0,
@@ -1218,8 +1218,8 @@
         "other": 0.0
       },
       "engagement30": {
-        "likes": 2172,
-        "comments": 53,
+        "likes": 2039,
+        "comments": 46,
         "shares": null,
         "saves": null
       },
@@ -1232,9 +1232,9 @@
         4.6
       ],
       "seriesIG": [
-        3.989,
-        0.93,
-        1.081,
+        4.791,
+        0.542,
+        0.667,
         0.0,
         0.0,
         0.0
