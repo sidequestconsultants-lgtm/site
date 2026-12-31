@@ -25388,6 +25388,110 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-30T10:59:11Z"
+    },
+    {
+      "external_id": "UgyPfTTgF5MRgQkPIuV4AaABAg",
+      "text": "Yogesh rawat ❤",
+      "posted_at": "2026-12-31T10:14:01Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "UgzPjICWgaQgjp6lix14AaABAg",
+      "text": "Yogesh ❤❤❤❤",
+      "posted_at": "2026-12-31T07:16:24Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "Ugx0srKTVG-bNjB8ySB4AaABAg",
+      "text": "Because of Akku and yogi I m watching lot of new shows now 😂",
+      "posted_at": "2026-12-31T04:32:17Z",
+      "likes": 2,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "Ugw1RPgo2Nrwm0mpkq54AaABAg",
+      "text": "❤",
+      "posted_at": "2026-12-31T02:39:39Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "UgzIWM6R9VG7Tknj9Pt4AaABAg",
+      "text": "Here for yourself",
+      "posted_at": "2026-12-30T18:20:54Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "Ugw5nYPrfEGjy8IA0SZ4AaABAg",
+      "text": "Here for yogesh ❤",
+      "posted_at": "2026-12-30T15:53:10Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "pos",
+      "theme": "other",
+      "language": "hinglish",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "UgwZu-garYYLeP1-Vkd4AaABAg",
+      "text": "Ypogesh",
+      "posted_at": "2026-12-30T14:46:42Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
+    },
+    {
+      "external_id": "Ugy94yQddyFbpftjb2V4AaABAg",
+      "text": "❤❤",
+      "posted_at": "2026-12-30T13:31:44Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": true,
+      "polarity": "neu",
+      "theme": "other",
+      "language": "other",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:18Z"
     }
   ],
   "pizzahut": [
@@ -40062,6 +40166,32 @@
       "language": "en",
       "model_version": "gemini-flash-lite-latest-classify-v1",
       "classified_at": "2026-12-14T19:48:11Z"
+    },
+    {
+      "external_id": "UgyUnXMhCbUVFOuTfTl4AaABAg",
+      "text": "their keshsv nagar pune centre is fraud... took my money but never delivered the order also stopped responding to calls... not even guest helpline email is responding ... go for other options and stop wasting money on dominos...",
+      "posted_at": "2026-12-13T19:10:30Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "neg",
+      "theme": "delivery",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:23Z"
+    },
+    {
+      "external_id": "Ugx2s3KHD7gwlU7_vOx4AaABAg",
+      "text": "Employees like Zenab are the heartbeat of great customer service. Her warmth and attentiveness at the Hawal, Srinagar outlet turned a frustrating wait into a five-star experience.",
+      "posted_at": "2026-12-08T17:23:32Z",
+      "likes": 0,
+      "platform": "yt",
+      "spam": false,
+      "polarity": "pos",
+      "theme": "service",
+      "language": "en",
+      "model_version": "gemini-flash-lite-latest-classify-v1",
+      "classified_at": "2026-12-31T11:20:23Z"
     }
   ],
   "subway": [
